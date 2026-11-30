@@ -1,0 +1,61 @@
+/* Long-form sections */
+.architecture .section-heading{margin:0 0 17px;align-items:center}
+.section-aside{font-size:.8rem;color:var(--muted)}
+.material-grid,.flat-layout,.questions{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(30px,5vw,90px)}
+.material-grid{margin-top:32px;align-items:stretch}
+.story-photo{position:relative;overflow:hidden;border-radius:15px;isolation:isolate;background:#252621}
+.story-photo img{position:absolute;inset:0;transition:transform 1s cubic-bezier(.2,.65,.2,1)}
+.story-photo:hover img{transform:scale(1.035)}
+.story-photo figcaption{position:absolute;left:16px;bottom:15px;background:#1d1e19d9;color:var(--light);border-radius:30px;padding:6px 12px;font-size:.78rem}
+.building-photo{min-height:380px}.building-photo img{object-position:50% 48%}
+.material-copy{align-self:center}.material-copy>div{border-top:1px solid var(--edge);padding:19px 0}.material-copy>div:last-child{padding-bottom:0}
+.section h3{font-size:1.28rem;line-height:1.28;letter-spacing:-.035em;font-weight:600;margin:0}
+.material-copy p,.district-details p{margin-top:8px;max-width:53ch;font-size:.96rem;line-height:1.65}
+.apartments{background:#20211d;border-radius:15px}.flat-layout{grid-template-columns:.9fr 1.1fr;align-items:stretch;margin-top:19px}
+.room-photo{min-height:330px}.area-range{margin:23px 0 25px;display:flex;align-items:center;gap:15px;color:var(--gold);font:500 clamp(34px,3.5vw,64px)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-.045em}.area-range i{height:1px;width:38px;background:currentColor;opacity:.65}.area-range small{font-size:.48em;letter-spacing:0}
+.district-head,.district-details{display:flex;align-items:flex-end;justify-content:space-between;gap:25px}.district-head{margin:18px 0 25px}.district-head p{margin:0;line-height:1.5;font-size:.93rem}.district-head strong{color:var(--light);font-weight:600}
+.place-list{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}.place-list button,.home-control{border-radius:30px;padding:9px 15px;font-size:.86rem;font-weight:600;border:1px solid var(--edge);transition:background .22s,color .22s,border-color .22s}
+.place-list button[aria-pressed=true]{background:var(--gold);color:#23251f;border-color:var(--gold)}.place-list button:hover{border-color:var(--gold)}
+.map-shell{position:relative;border-radius:15px;overflow:hidden;isolation:isolate;background:#dfdccb}.base-fallback{width:100%;height:100%;object-position:50% 52%}
+#district-map{height:clamp(350px,32vw,540px);background:#dfdccb;color:#252621;z-index:0;outline-offset:-5px;touch-action:manipulation}
+#district-map.leaflet-touch-drag.leaflet-touch-zoom{touch-action:none}
+.home-control{position:absolute;top:13px;left:13px;display:flex;align-items:center;gap:7px;color:#24251f;background:var(--light);border-color:#d5d2c7;box-shadow:0 2px 8px #2222;z-index:1}
+.home-control:hover{background:white}.home-control .icon{width:16px;height:16px}
+#district-map .leaflet-bar{overflow:hidden;border:1px solid #c2bfaf;border-radius:12px;box-shadow:0 2px 8px #2222}
+#district-map .leaflet-bar a{width:38px;height:37px;line-height:37px;background:#faf8f1;color:#2a2a23}
+#district-map .leaflet-bar a.leaflet-disabled{color:#a19f93}
+#district-map .leaflet-control-attribution{font-size:11px;color:#31362c}
+#district-map .leaflet-control-attribution a{color:#364a32}
+#district-map .leaflet-control-scale-line{color:#31362c;font:600 11px/1.2 Manrope,Arial,sans-serif;border-color:#65685b}
+.district-pin{border-radius:50%;background:#fbf7e9;color:#444a3a;border:1.5px solid #818570;box-shadow:0 2px 5px #25271742;display:grid;place-items:center;transition:background .2s,color .2s}
+.district-pin svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.district-pin.active{background:#292c24;color:#f0d5a7;border-color:#efce99;box-shadow:0 0 0 4px #b8995c65,0 3px 9px #26271d45}
+.leaflet-tooltip{font:600 .8rem Manrope,Arial,sans-serif;color:#252621;border-radius:8px}
+.district-details{align-items:flex-start;margin-top:23px}.district-details>div:first-child{min-height:86px}.map-hint{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:.82rem;line-height:1.5;max-width:255px}.map-hint svg{color:var(--gold);width:16px;height:16px}
+.questions{grid-template-columns:.7fr 1.3fr;align-items:start}.qa-list{border-top:1px solid var(--edge)}.qa-list details{border-bottom:1px solid var(--edge)}.qa-list summary{display:flex;align-items:center;justify-content:space-between;gap:15px;cursor:pointer;list-style:none;padding:21px 0;font-size:1.03rem;font-weight:600}.qa-list summary::-webkit-details-marker{display:none}.qa-list summary span{display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--edge);border-radius:50%;color:var(--gold);flex:none;transition:transform .28s,background .28s}.qa-list summary .icon{width:15px;height:15px}.qa-list details[open] summary span{transform:rotate(45deg);background:#35372f}.qa-answer p{margin:0 0 24px;font-size:.96rem;max-width:62ch}
+@media(min-width:761px) and (max-width:1080px){.desk-nav{gap:12px}.desk-nav a,.desk-nav button{font-size:.77rem}header{gap:10px}}
+@media(min-width:761px) and (max-width:870px){header{margin:0 20px}.contact-btn{padding:10px 12px}.logo .brand{width:30px}.desk-nav{gap:10px}}
+@media(max-width:760px){.material-grid,.flat-layout,.questions{grid-template-columns:1fr;gap:24px}.building-photo,.room-photo{min-height:0;aspect-ratio:1.5}.material-grid{margin-top:22px}.material-copy>div{padding:16px 0}.architecture .section-heading{align-items:flex-start}.section-aside{font-size:.74rem}.area-range{margin:20px 0}.district-head,.district-details{align-items:flex-start;flex-direction:column;gap:12px}.place-list{gap:6px}.place-list button{padding:8px 10px;font-size:.78rem}.district-head{margin:14px 0 18px}.map-hint{max-width:none}.district-details>div:first-child{min-height:0}.district-details p{margin-top:7px}#district-map{height:365px}.qa-list summary{font-size:.96rem}.district .eyebrow{margin-top:0}}
+@media(prefers-reduced-motion:no-preference){
+  .motion-in{animation:section-enter .65s cubic-bezier(.19,.68,.24,1) both;animation-delay:var(--delay,0ms)}
+  .motion-in.from-below{--travel:-20px}
+  @keyframes section-enter{from{opacity:.18;transform:translateY(var(--travel,24px))}to{opacity:1;transform:translateY(0)}}
+  .motion-in .line{animation:line-grow .7s ease both;transform-origin:left}
+  @keyframes line-grow{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+  .qa-list details[open] .qa-answer{animation:answer-enter .32s ease-out}
+  @keyframes answer-enter{from{opacity:.1;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  .district-pin.active svg{animation:pin-select .32s ease-out}
+  @keyframes pin-select{0%{transform:scale(.8)}65%{transform:scale(1.12)}100%{transform:scale(1)}}
+  .viewer-frame img.swap-in{animation:frame-enter .4s ease-out}
+  @keyframes frame-enter{from{opacity:.45;transform:scale(.985)}to{opacity:1;transform:none}}
+}
+#district-map{height:clamp(480px,46vw,740px)}
+.map-presets{position:absolute;left:14px;top:14px;display:flex;gap:2px;padding:4px;border:1px solid #b7b7a8;border-radius:30px;background:#f8f6ec;box-shadow:0 2px 9px #25262124}
+.map-presets button{display:inline-flex;align-items:center;gap:5px;border-radius:24px;color:#303329;font-size:.83rem;font-weight:600;padding:7px 12px}
+.map-presets button:hover,.map-presets button:focus-visible{background:#dedfcc}.map-presets .icon{width:15px;height:15px}
+.district .place-list{margin:17px 0 0}.district-head h2{max-width:78%}
+.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gallery-card{aspect-ratio:1.48}.gallery-card span{display:grid;gap:3px}.gallery-card small{font-size:.75rem;color:#f1ebdf;font-weight:400}
+#gallery-dialog{width:min(1200px,calc(100% - 28px))}.viewer-frame{height:min(70dvh,780px)}
+@media(max-width:760px){#district-map{height:clamp(430px,65svh,620px)}.district-head h2{max-width:none}.map-presets{top:10px;left:8px;padding:2px}.map-presets button{font-size:.73rem;padding:8px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery-card{aspect-ratio:1.13}.gallery-card:first-child{grid-column:1/-1;aspect-ratio:1.8}.gallery-card small{font-size:.66rem}.viewer-frame{height:56dvh}}
+@media(max-width:360px){.map-presets{flex-direction:column;align-items:flex-start;border-radius:12px}.map-presets button{padding:5px 10px}}
